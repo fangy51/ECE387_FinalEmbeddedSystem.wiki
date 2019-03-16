@@ -4,7 +4,7 @@ So, I plan to use sensors that detect human physical conditions and play differe
 
 # **Basic Goals:**
 Allow users to import music. Then automatically divide those songs according to rhythm. Detect heartbeat. Then play songs by matching current heartbeat rate with suitable rhythm. (use blue tooth if play music on another deceive; use sound player otherwise)
-Advanced goals:
+# **Advanced goals:**
 Test more physical conditions. Then display all conditions and provide suggestions basis on calculation. 
 
 # **Materials:**
